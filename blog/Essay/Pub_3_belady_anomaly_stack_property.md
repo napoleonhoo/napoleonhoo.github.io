@@ -4,7 +4,7 @@
 
 简单来讲，Belady 异常是这样的：对相同的页面访问序列，使用相同的页面置换算法时，增加物理页框数量，缺页次数反而增加。当我们使用 FIFO 页面置换算法，我们来看一个例子：
 
-![Belady Anomaly](./1_belady_anomaly.png)
+![Belady Anomaly](3_1_belady_anomaly.png)
 
 这显然不是我们期望的，因为这意味着我们买个大内存条反而是没用的！但是有一种算法是不会出现 Belady 异常的，这种算法有一个共同的特性——**栈特性**。
 
@@ -12,6 +12,6 @@
 
 用同样的页面引用序列，但是使用具有栈特性的 LRU 算法，举个例子：
 
-![LRU Stack Property](./2_stack_property.png)
+![LRU Stack Property](3_2_stack_property.png)
 
 注：不是说不具有栈特性的算法都会遭遇 Belady 异常的问题，Belady 异常只有在特定条件才会触发。
