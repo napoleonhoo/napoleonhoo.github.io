@@ -22,10 +22,13 @@
 - [ ] 线程的同步与互斥的区别？
 - [x] 信号量在现实中的作用
 - [ ] 为什么 DMA 不需要使用 CPU？
+- [ ] 总线
 
 ## 算法
 
 - [ ] super-agent
 - [ ] harness agent & 上云
+- [ ] LLM wiki
+- [ ] 书评：这就是 ChatGPT
 
 
