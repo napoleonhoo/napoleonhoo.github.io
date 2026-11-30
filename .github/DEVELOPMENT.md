@@ -57,6 +57,20 @@ bundle exec jekyll serve
    目录，链接点着正常；而线上 Linux 是两个目录，直接 404。
 2. 只看首页点得通的几个链接，不会发现深层文章里的坏链接。
 
+### 标记「已发布」
+
+不再用文件名前缀 `Pub_`，改为在文章开头的 front matter（Obsidian 中即「属性」）里写：
+
+```yaml
+---
+status: published
+---
+```
+
+- Obsidian 里打开 `blog/_publish_status.base` 可分「已发布 / 未发布」两张表查看。
+  文件名以 `_` 开头，Jekyll 不会把它发布到网站。
+- **不要用 `published` 作为键名**：它是 Jekyll 保留字段，`published: false` 会让页面不被构建。
+
 ---
 
 ## 2. 提交前检查（SOP 核心）
