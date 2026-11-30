@@ -71,6 +71,21 @@ status: published
   文件名以 `_` 开头，Jekyll 不会把它发布到网站。
 - **不要用 `published` 作为键名**：它是 Jekyll 保留字段，`published: false` 会让页面不被构建。
 
+同步发到其他平台时，用列表属性 `platforms` 记录（Obsidian 中为「列表」类型）：
+
+```yaml
+---
+status: published
+platforms:
+  - pages
+  - zhihu
+---
+```
+
+- 平台名统一用英文小写：`pages`（本站 GitHub Pages）、`zhihu`（知乎）。不要写成「知乎」等其他形式，
+  否则筛选时会被当成不同的值。
+- 同样不要用 `tags` / `categories` 作为键名，它们在 Jekyll 中有特殊含义。
+
 ---
 
 ## 2. 提交前检查（SOP 核心）

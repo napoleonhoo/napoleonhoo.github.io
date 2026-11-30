@@ -1,5 +1,8 @@
 ---
 status: published
+platforms:
+  - pages
+  - zhihu
 ---
 
 # Batch Norm：批标准化

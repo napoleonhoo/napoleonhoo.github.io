@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # § bytes.Buffer
 
 ## 1 路径

@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # tuple

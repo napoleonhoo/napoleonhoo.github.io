@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # C++ Coredump：竞态问题

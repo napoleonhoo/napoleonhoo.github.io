@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # C++ Coredump：常见第三方库的使用

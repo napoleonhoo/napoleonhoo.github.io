@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # 什么是 Belady 异常与栈特性？

@@ -1,4 +1,6 @@
 ---
+platforms:
+  - pages
 layout: default
 title: MIT 6.172 Performance Engineering of Software Systems
 ---

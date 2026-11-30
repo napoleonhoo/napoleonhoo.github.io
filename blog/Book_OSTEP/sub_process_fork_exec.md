@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # 操作系统：子进程的`fork`与 `exec` 

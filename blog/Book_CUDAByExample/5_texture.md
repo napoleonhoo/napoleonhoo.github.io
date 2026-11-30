@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # CUDA by Example 笔记(五): 纹理内存
 
 *对应书本第7章*

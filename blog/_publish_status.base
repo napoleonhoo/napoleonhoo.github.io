@@ -1,12 +1,56 @@
 filters:
   and:
     - file.ext == "md"
+    - '!file.name.startsWith("0_")'
+    - '!file.name.startsWith("Ch0_")'
+formulas:
+  on_pages: 'if(file.hasProperty("platforms"), platforms.contains("pages"), false)'
+  on_zhihu: 'if(file.hasProperty("platforms"), platforms.contains("zhihu"), false)'
+  combo: 'if(file.hasProperty("platforms"), platforms.sort().join(" + "), "（未发布）")'
+properties:
+  formula.on_pages:
+    displayName: Pages
+  formula.on_zhihu:
+    displayName: zhihu
+  formula.combo:
+    displayName: 发布平台
 views:
   - type: table
-    name: 已发布
+    name: 平台总览
+    groupBy:
+      property: formula.combo
+      direction: ASC
+    order:
+      - file.name
+      - file.folder
+      - formula.on_pages
+      - formula.on_zhihu
+    sort:
+      - property: file.folder
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 待发 zhihu
     filters:
       and:
-        - status == "published"
+        - formula.on_pages == true
+        - formula.on_zhihu == false
+    order:
+      - file.name
+      - file.folder
+      - file.mtime
+    sort:
+      - property: file.folder
+        direction: ASC
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: 待发 Pages
+    filters:
+      and:
+        - formula.on_zhihu == true
+        - formula.on_pages == false
     order:
       - file.name
       - file.folder
@@ -20,9 +64,7 @@ views:
     name: 未发布
     filters:
       and:
-        - status != "published"
-        - '!file.name.startsWith("0_")'
-        - '!file.name.startsWith("Ch0_")'
+        - '!file.hasProperty("platforms")'
     order:
       - file.name
       - file.folder

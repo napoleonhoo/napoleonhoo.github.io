@@ -1,4 +1,6 @@
 ---
+platforms:
+  - pages
 layout: default
 Title: Napoleon Hoo's LeetCode + 《剑指Offer》 + C (LOC)
 ---

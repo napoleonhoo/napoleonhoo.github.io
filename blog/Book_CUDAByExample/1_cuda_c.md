@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # CUDA by Example 笔记(一): CUDA C介绍
 
 *对应书本第三章*

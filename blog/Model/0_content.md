@@ -1,4 +1,6 @@
 ---
+platforms:
+  - pages
 layout: default
 title: 模型
 ---

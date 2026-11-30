@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # CUDA by Example 笔记(四): 常量内存与事件
 
 *对应书本第6章*

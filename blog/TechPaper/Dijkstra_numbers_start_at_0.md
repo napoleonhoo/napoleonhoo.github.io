@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # 计算机基础课：Dijkstra 大神的《为什么数字应该从 0 开始？》

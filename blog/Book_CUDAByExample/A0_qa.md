@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # CUDA by Example 笔记(Appendix 0): 疑问与解答
 
 ## 内容

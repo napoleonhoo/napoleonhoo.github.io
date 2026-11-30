@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # CUDA by Example 笔记(八): 多GPU
 
 *对应书本11章*

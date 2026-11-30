@@ -1,5 +1,8 @@
 ---
 status: published
+platforms:
+  - pages
+  - zhihu
 ---
 
 # NSW：ANN 检索算法（一）

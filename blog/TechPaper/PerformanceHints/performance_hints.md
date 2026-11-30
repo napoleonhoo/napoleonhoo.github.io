@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 学《Performance Hints》：Google Jeff Dean 大神的性能优化方法论

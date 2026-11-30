@@ -1,5 +1,8 @@
 ---
 status: published
+platforms:
+  - pages
+  - zhihu
 ---
 
 # Lecture 5 C to Assembly

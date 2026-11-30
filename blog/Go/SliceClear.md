@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # 清空slice的两种方法
 
 当我刚开始学习Go语言时，对slice中没有类似于C++的vector中clear()/erase()的函数而感到不知所措。后来的我却发现，Go中对清空、删除元素有着更方便的操作。

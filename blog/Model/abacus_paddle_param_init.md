@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # abacus与paddle的参数初始化方式
 
 这里主要讲的是FC(Fully Connected，全连接)层的weight和bias的初始化方式。

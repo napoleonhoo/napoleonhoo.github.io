@@ -1,3 +1,8 @@
+---
+platforms:
+  - pages
+---
+
 # CUDA by Example 笔记(六): 原子操作
 
 *对应书本第9章与附录*

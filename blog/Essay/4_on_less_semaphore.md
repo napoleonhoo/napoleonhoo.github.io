@@ -1,5 +1,7 @@
 ---
 status: published
+platforms:
+  - zhihu
 ---
 
 # 操作系统教材课程中的“信号量”真的有用吗？
