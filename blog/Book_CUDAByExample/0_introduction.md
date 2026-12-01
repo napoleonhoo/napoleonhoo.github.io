@@ -1,6 +1,7 @@
 ---
 platforms:
   - pages
+  - zhihu
 layout: default
 title: CUDA by Example
 ---

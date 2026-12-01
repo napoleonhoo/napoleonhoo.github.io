@@ -1,6 +1,7 @@
 ---
 platforms:
   - pages
+  - zhihu
 ---
 
 # CUDA by Example 笔记(六): 原子操作

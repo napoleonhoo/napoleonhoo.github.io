@@ -23,12 +23,13 @@
 - [x] 信号量在现实中的作用
 - [x] 为什么 DMA 不需要使用 CPU？
 - [ ] 总线
+- [ ] protobuf RPC client/server 侧可以有多不同
 
 ## 算法
 
 - [ ] super-agent
 - [ ] harness agent & 上云
 - [ ] LLM wiki
-- [ ] 书评：这就是 ChatGPT
+- [x] 书评：这就是 ChatGPT
 
 

@@ -1,6 +1,7 @@
 ---
 platforms:
   - pages
+  - zhihu
 ---
 
 # CUDA by Example 笔记(二): 并行编程基础

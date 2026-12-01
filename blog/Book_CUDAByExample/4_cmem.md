@@ -1,6 +1,7 @@
 ---
 platforms:
   - pages
+  - zhihu
 ---
 
 # CUDA by Example 笔记(四): 常量内存与事件

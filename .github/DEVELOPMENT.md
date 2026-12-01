@@ -79,11 +79,12 @@ status: published
 platforms:
   - pages
   - zhihu
+  - wxmp
 ---
 ```
 
-- 平台名统一用英文小写：`pages`（本站 GitHub Pages）、`zhihu`（知乎）。不要写成「知乎」等其他形式，
-  否则筛选时会被当成不同的值。
+- 平台名统一用英文小写：`pages`（本站 GitHub Pages）、`zhihu`（知乎）、`wxmp`（微信公众号）。
+  不要写成「知乎」「公众号」等其他形式，否则筛选时会被当成不同的值。
 - 同样不要用 `tags` / `categories` 作为键名，它们在 Jekyll 中有特殊含义。
 
 ---
