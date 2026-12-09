@@ -2,7 +2,7 @@
 
 ## 工程
 
-- [ ] C++ coredump 手册
+- [x] C++ coredump 手册
 - [x] workload
 - [ ] e<sup>2</sup> prom、内存、固态硬盘
 - [x] 《操作系统导论》书评
@@ -24,6 +24,8 @@
 - [x] 为什么 DMA 不需要使用 CPU？
 - [ ] 总线
 - [ ] protobuf RPC client/server 侧可以有多不同
+- [x] 书评 深度学习进阶
+- [ ] 书评
 
 ## 算法
 
