@@ -26,6 +26,7 @@
 - [ ] protobuf RPC client/server 侧可以有多不同
 - [x] 书评 深度学习进阶
 - [ ] 书评
+- [x] shell 运行命令使用 fork、exec
 
 ## 算法
 
